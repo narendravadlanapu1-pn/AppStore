@@ -1,0 +1,67 @@
+/* Background wrapper */
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers horizontally */
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-image: linear-gradient(#fff1eb, #ace0f9);
+  padding: 20px;
+  text-align: center; /* ensures children like h1 also center */
+}
+
+/* Heading */
+.heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 20px;
+  font-family: Bree Serif;
+}
+
+/* Search Box */
+.search-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 25px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 8px 12px;
+  background-color: white;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-icon {
+  width: 22px;
+  height: 22px;
+  margin-left: 10px;
+}
+
+/* Tabs */
+.tabs-list {
+  display: flex;
+  justify-content: center;
+
+  gap: 12px;
+  margin-bottom: 25px;
+  padding: 0;
+  list-style-type: none;
+}
+
+/* Apps Grid */
+.apps-list {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0;
+  list-style-type: none;
+}

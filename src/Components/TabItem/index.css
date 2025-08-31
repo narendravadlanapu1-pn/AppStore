@@ -1,0 +1,28 @@
+.tab-item {
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease;
+  color: #475569;
+  display: flex;
+  flex-direction: row;
+}
+
+.tab-item.active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+  display: flex;
+  flex-direction: row;
+}
+.tabs-list {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
